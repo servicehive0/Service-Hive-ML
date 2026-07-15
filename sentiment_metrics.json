@@ -1,0 +1,68 @@
+{
+  "data_source": "synthetic",
+  "n_samples": 750,
+  "classes": [
+    "Positive",
+    "Neutral",
+    "Negative"
+  ],
+  "models_compared": {
+    "naive_bayes": {
+      "accuracy": 0.9867,
+      "precision_macro": 0.9872,
+      "recall_macro": 0.9867,
+      "f1_macro": 0.9867,
+      "confusion_matrix": [
+        [
+          50,
+          0,
+          0
+        ],
+        [
+          0,
+          50,
+          0
+        ],
+        [
+          0,
+          2,
+          48
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "Negative",
+        "Neutral",
+        "Positive"
+      ]
+    },
+    "logistic_regression": {
+      "accuracy": 1.0,
+      "precision_macro": 1.0,
+      "recall_macro": 1.0,
+      "f1_macro": 1.0,
+      "confusion_matrix": [
+        [
+          50,
+          0,
+          0
+        ],
+        [
+          0,
+          50,
+          0
+        ],
+        [
+          0,
+          0,
+          50
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "Negative",
+        "Neutral",
+        "Positive"
+      ]
+    }
+  },
+  "selected_model": "naive_bayes"
+}

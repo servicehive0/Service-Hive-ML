@@ -1,0 +1,72 @@
+{
+  "data_source": "synthetic",
+  "n_samples": 5000,
+  "feature_columns": [
+    "recent_count",
+    "older_count"
+  ],
+  "classes": [
+    "falling",
+    "steady",
+    "rising"
+  ],
+  "models_compared": {
+    "logistic_regression": {
+      "accuracy": 0.929,
+      "precision_macro": 0.9339,
+      "recall_macro": 0.927,
+      "f1_macro": 0.9292,
+      "confusion_matrix": [
+        [
+          245,
+          22,
+          1
+        ],
+        [
+          8,
+          364,
+          5
+        ],
+        [
+          8,
+          27,
+          320
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "falling",
+        "steady",
+        "rising"
+      ]
+    },
+    "random_forest": {
+      "accuracy": 0.859,
+      "precision_macro": 0.8888,
+      "recall_macro": 0.8557,
+      "f1_macro": 0.8635,
+      "confusion_matrix": [
+        [
+          226,
+          41,
+          1
+        ],
+        [
+          7,
+          360,
+          10
+        ],
+        [
+          4,
+          78,
+          273
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "falling",
+        "steady",
+        "rising"
+      ]
+    }
+  },
+  "selected_model": "logistic_regression"
+}

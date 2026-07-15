@@ -1,0 +1,74 @@
+{
+  "data_source": "synthetic",
+  "n_samples": 5000,
+  "feature_columns": [
+    "hours_since_accepted",
+    "otp_verified",
+    "provider_total_jobs",
+    "price_ratio"
+  ],
+  "classes": [
+    "low",
+    "medium",
+    "high"
+  ],
+  "models_compared": {
+    "logistic_regression": {
+      "accuracy": 0.727,
+      "precision_macro": 0.5951,
+      "recall_macro": 0.6929,
+      "f1_macro": 0.6172,
+      "confusion_matrix": [
+        [
+          560,
+          169,
+          19
+        ],
+        [
+          12,
+          116,
+          48
+        ],
+        [
+          0,
+          25,
+          51
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    "random_forest": {
+      "accuracy": 0.705,
+      "precision_macro": 0.6029,
+      "recall_macro": 0.6858,
+      "f1_macro": 0.6127,
+      "confusion_matrix": [
+        [
+          531,
+          204,
+          13
+        ],
+        [
+          10,
+          126,
+          40
+        ],
+        [
+          0,
+          28,
+          48
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "low",
+        "medium",
+        "high"
+      ]
+    }
+  },
+  "selected_model": "logistic_regression"
+}

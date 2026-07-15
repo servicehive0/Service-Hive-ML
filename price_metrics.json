@@ -1,0 +1,23 @@
+{
+  "data_source": "synthetic",
+  "n_samples": 5000,
+  "feature_columns": [
+    "service_type",
+    "city",
+    "complexity"
+  ],
+  "task_type": "regression",
+  "models_compared": {
+    "linear_regression": {
+      "mae_pkr": 284.3,
+      "rmse_pkr": 421.6,
+      "r2_score": 0.8826
+    },
+    "random_forest": {
+      "mae_pkr": 261.6,
+      "rmse_pkr": 357.3,
+      "r2_score": 0.9157
+    }
+  },
+  "selected_model": "random_forest"
+}
